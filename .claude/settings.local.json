@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(cd \"/Users/kwabenagenfi/kwabeha-portfolio\" && echo \"=== rateLimit.ts ===\" && cat src/lib/rateLimit.ts && echo \"=== AskKobe.tsx ===\" && cat src/components/AskKobe.tsx && echo \"=== answerBank.ts \\(head\\) ===\" && head -60 src/lib/answerBank.ts && echo \"=== embed.ts ===\" && cat scripts/embed.ts)",
+      "Read(//Users/kwabenagenfi/kwabeha-portfolio/**)",
+      "Bash(npm run *)",
+      "Bash(mkdir -p /tmp/pw-test)",
+      "Read(//tmp/**)",
+      "Bash(npm init *)",
+      "Bash(npm install *)",
+      "Bash(npx playwright *)",
+      "Bash(node drive.js)",
+      "Bash(lsof -ti:5173 -sTCP:LISTEN)",
+      "Bash(xargs -r kill)",
+      "Bash(curl -sf http://localhost:5173/)",
+      "Bash(break)",
+      "Bash(node drive2.js)",
+      "Bash(ipconfig getifaddr *)"
+    ]
+  }
+}

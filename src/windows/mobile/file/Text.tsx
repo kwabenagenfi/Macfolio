@@ -1,0 +1,34 @@
+import MobileWindowWrapper from "#hoc/MobileWindowWrapper";
+import MobileWindowHeader from "#components/mobile/WindowHeader";
+import useWindowStore from "#store/window";
+
+const MobileTextContent = () => {
+  const {
+    windows: {
+      txtfile: { data },
+    },
+  } = useWindowStore();
+
+  if (!data || data.fileType !== "txt") return null;
+
+  const { name, image, subtitle, description } = data;
+
+  return (
+    <>
+      <MobileWindowHeader windowKey="txtfile" title="Preview" />
+
+      <div className="px-5 pb-5 pt-10 space-y-7">
+        {image && <img src={image} alt={name} className="w-20 rounded-full" />}
+
+        {subtitle && <h1 className="font-bold">{subtitle}</h1>}
+
+        {Array.isArray(description) &&
+          description.map((text, i) => <p key={i}>{text}</p>)}
+      </div>
+    </>
+  );
+};
+
+const MobileText = MobileWindowWrapper(MobileTextContent, "txtfile");
+
+export default MobileText;
