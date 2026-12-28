@@ -209,29 +209,39 @@ const dockApps: DockApp[] = [
 const blogPosts: BlogPost[] = [
   {
     id: 1,
-    date: "Sep 2, 2025",
+    date: "Dec 2026",
     title:
-      "TypeScript Explained: What It Is, Why It Matters, and How to Master It",
+      "Phomin: Building Delivery From the Street Up — 4,500 Deliveries in 2026, Dispatch Algorithms, and the Mino Robot",
     image: "/images/blog1.png",
-    link: "https://jsmastery.com/blog/typescript-explained-what-it-is-why-it-matters-and-how-to-master-it",
+    link: "https://kwabehagenfi.com",
   },
   {
     id: 2,
-    date: "Aug 28, 2025",
-    title: "The Ultimate Guide to Mastering Three.js for 3D Development",
+    date: "Sep 2026",
+    title:
+      "Walmart Global Tech: Software Engineering Intern, API Infrastructure + Delivery (Jun–Sep 2026)",
     image: "/images/blog2.png",
-    link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-three-js-for-3d-development",
+    link: "https://www.linkedin.com/in/kwabeha-genfi-a547182a3",
   },
   {
     id: 3,
-    date: "Aug 15, 2025",
-    title: "The Ultimate Guide to Mastering GSAP Animations",
+    date: "2026",
+    title:
+      "Fomena AI Search: +54% Growth, From 3,500 to 5,400 — and a Focus on LLM Token Optimization & Robotic ML Inference",
     image: "/images/blog3.png",
-    link: "https://jsmastery.com/blog/the-ultimate-guide-to-mastering-gsap-animations",
+    link: "https://github.com/kwabenagenfi",
   },
 ];
 
 const techStack: TechStackCategory[] = [
+  {
+    category: "Focus",
+    items: [
+      "LLM Token Optimization",
+      "Robotic ML Inference",
+      "Dispatch / Logistics Algorithms",
+    ],
+  },
   {
     category: "Frontend",
     items: ["React.js", "Next.js", "TypeScript", "Tailwind CSS"],
@@ -279,6 +289,13 @@ const socials: Social[] = [
     icon: "/icons/twitter.svg",
     bg: "#ff866b",
     link: "https://x.com/kobekgenfi",
+  },
+  {
+    id: 4,
+    text: "Website",
+    icon: "/icons/search.svg",
+    bg: "#1a7f4b",
+    link: "https://kwabehagenfi.com",
   },
 ];
 
@@ -349,8 +366,8 @@ const WORK_LOCATION: RootLocation = {
   children: [
     // ▶ Project 1
     {
-      id: 5,
-      name: "Fomena",
+      id: 20,
+      name: "Mino Robot",
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-10 left-5",
@@ -358,34 +375,70 @@ const WORK_LOCATION: RootLocation = {
       children: [
         {
           id: 1,
-          name: "Fomena Project.txt",
+          name: "Mino Robot.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-5 left-10",
           description: [
-            "Software Engineer Intern at Fomena, working on a team that deployed the Fomena auction app and, more recently, an AI search engine for finding cars in your local area.",
-            "Contributed across the web and mobile applications, gaining hands-on experience in full-stack development with React, Node.js, Firebase, and AWS.",
-            "Also built FomenaPortal, a React Native app, including handling iOS ad hoc distribution (UDID registration, provisioning profiles, Diawi builds through Xcode) for internal testing.",
-            "One memorable debugging session: tracking down why images from Firebase Storage weren't displaying on FomenaPortal despite valid URLs in Firestore.",
+            "Phomin's delivery robot: LiDAR sensing, four hub wheels, and heated, sealed cargo, built toward Level 4 autonomy in defined operating areas.",
+            "Robotic ML inference where latency, power, and safety are the constraints.."
           ],
-        },
-        {
-          id: 4,
-          name: "fomena.png",
-          icon: "/images/image.png",
-          kind: "file",
-          fileType: "img",
-          position: "top-52 right-80",
-          imageUrl: "/images/project-1.png",
         },
       ],
     },
 
     // ▶ Project 2
     {
-      id: 6,
-      name: "Sam Tires Web App",
+      id: 21,
+      name: "Dispatch/Logistics",
+      icon: "/images/folder.png",
+      kind: "folder",
+      position: "top-10 left-80",
+      windowPosition: "top-[12vh] left-7",
+      children: [
+        {
+          id: 1,
+          name: "Dispatch/Logistics.txt",
+          icon: "/images/txt.png",
+          kind: "file",
+          fileType: "txt",
+          position: "top-5 left-10",
+          description: [
+            "Dispatch, routing, batching, and ETA algorithms for Phomin — sharper, more efficient logistical routes and combinations, one food delivery at a time.",
+            "Grounded in 4,500 deliveries I completed by myself in 2026.."
+          ],
+        },
+      ],
+    },
+
+    // ▶ Project 3
+    {
+      id: 22,
+      name: "iMessage Instinct Agent",
+      icon: "/images/folder.png",
+      kind: "folder",
+      position: "top-52 left-5",
+      windowPosition: "top-[20vh] left-5",
+      children: [
+        {
+          id: 1,
+          name: "iMessage Instinct Agent.txt",
+          icon: "/images/txt.png",
+          kind: "file",
+          fileType: "txt",
+          position: "top-5 left-10",
+          description: [
+            "Phomin's iMessage contact and dietary agent: a customer agent that knows the person, their food, and their order — built as a direct Instinct competitor, with guardrails mapped before scale.."
+          ],
+        },
+      ],
+    },
+
+    // ▶ Project 4
+    {
+      id: 23,
+      name: "Inference Labs",
       icon: "/images/folder.png",
       kind: "folder",
       position: "top-52 right-80",
@@ -393,59 +446,61 @@ const WORK_LOCATION: RootLocation = {
       children: [
         {
           id: 1,
-          name: "Sam Tires Project.txt",
-          icon: "/images/txt.png",
-          kind: "file",
-          fileType: "txt",
-          position: "top-5 right-10",
-          description: [
-            "Contract web application developer for Sam Tires, a local tire business based in Cincinnati and Atlanta.",
-            "Built and shipped the business's customer-facing web application, handling everything from planning to delivery as the sole contracted developer.",
-            "Focused on a clean, fast experience so customers could find what they needed without friction.",
-          ],
-        },
-        {
-          id: 4,
-          name: "sam-tires.png",
-          icon: "/images/image.png",
-          kind: "file",
-          fileType: "img",
-          position: "top-52 left-80",
-          imageUrl: "/images/project-2.png",
-        },
-      ],
-    },
-
-    // ▶ Project 3
-    {
-      id: 7,
-      name: "Sichauns Palace App",
-      icon: "/images/folder.png",
-      kind: "folder",
-      position: "top-10 left-80",
-      windowPosition: "top-[33vh] left-7",
-      children: [
-        {
-          id: 1,
-          name: "Sichauns Palace Project.txt",
+          name: "Inference Labs.txt",
           icon: "/images/txt.png",
           kind: "file",
           fileType: "txt",
           position: "top-5 left-10",
           description: [
-            "Contracted mobile application developer for Sichauns Palace, a local food business.",
-            "Built a mobile app for internal affairs — inventory and order tracking — so staff could manage stock and orders from one place.",
-            "Worked directly with the business to translate their day-to-day operations into a simple, reliable mobile workflow.",
+            "Born from the Instinct agent and LLM work: hands-on labs on token optimization, KV cache, decoding, batching, precision, and p99 latency — how models run fast, measured instead of guessed.."
           ],
         },
+      ],
+    },
+
+    // ▶ Project 5
+    {
+      id: 24,
+      name: "College Radio",
+      icon: "/images/folder.png",
+      kind: "folder",
+      position: "top-52 left-80",
+      windowPosition: "top-[33vh] left-7",
+      children: [
         {
-          id: 4,
-          name: "sichauns-palace.png",
-          icon: "/images/image.png",
+          id: 1,
+          name: "College Radio.txt",
+          icon: "/images/txt.png",
           kind: "file",
-          fileType: "img",
-          position: "top-52 right-80",
-          imageUrl: "/images/project-3.png",
+          fileType: "txt",
+          position: "top-5 left-10",
+          description: [
+            "My lead passion project: a cross-platform playlist converter between Apple Music and Spotify, with local-event discovery and ticketing.",
+            "React Native, Python parsing backend, competitive research against Airbuds/AirbudFM.."
+          ],
+        },
+      ],
+    },
+
+    // ▶ Project 6
+    {
+      id: 25,
+      name: "ANIM",
+      icon: "/images/folder.png",
+      kind: "folder",
+      position: "top-80 left-5",
+      windowPosition: "top-[33vh] left-5",
+      children: [
+        {
+          id: 1,
+          name: "ANIM.txt",
+          icon: "/images/txt.png",
+          kind: "file",
+          fileType: "txt",
+          position: "top-5 left-10",
+          description: [
+            "Chief Technical Officer / co-founder of a sports-recruiting platform, leading a team of 4 developers: athlete progress-tracking plus ANIM Scout, the recruiter feed with save/watchlist profiles and direct messaging.."
+          ],
         },
       ],
     },
@@ -484,13 +539,14 @@ const ABOUT_LOCATION: RootLocation = {
       kind: "file",
       fileType: "txt",
       position: "top-60 left-5",
-      subtitle: "Meet the Developer Behind the Code",
+      subtitle: "Founder & Architect, Phomin",
       image: "/images/kobe-1.jpg",
       description: [
-        "Hey! I'm Kwabena \"Kobe\" Genfi 🤟🏾. Born in Brooklyn, raised in Queens, and I spent most of my formative years in Ghana before returning to the US for higher education.",
-        "I'm studying Computer Science with a minor in Mathematics at the University of Cincinnati, working towards a Master's in Artificial Intelligence, with a focus on backend development and robotic systems.",
-        "Outside of code, you'll catch me playing football, making beats, cooking, or traveling — I'm big on clean UI, good UX, and writing code that doesn't need a search party to debug.",
-        "My goal is to grow into a DevOps/Platform engineering role, and I'd love to earn a PhD in machine learning someday.",
+        "Hey! I'm Kwabena \"Kobe\" Genfi 🤟🏾 — founder and architect of Phomin, building delivery from the street up in San Francisco (Dec 2026).",
+        "In 2026 I completed 4,500 deliveries by myself, then started building the system on top of that experience: dispatch and logistics algorithms, and Mino, Phomin's delivery robot.",
+        "Before Phomin: Software Engineering Intern at Walmart Global Tech (Jun–Sep 2026, API Infrastructure + Delivery), and Fomena, where AI search grew +54% (3,500 → 5,400).",
+        "Studying Computer Science with a minor in Mathematics at the University of Cincinnati (UC Berkeley on hold). Current focus: LLM token optimization and robotic ML inference.",
+        "Find me at kwabehagenfi.com, on GitHub, and on LinkedIn.",
       ],
     },
   ],
