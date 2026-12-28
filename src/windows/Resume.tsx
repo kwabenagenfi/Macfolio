@@ -11,16 +11,19 @@ import "react-pdf/dist/Page/TextLayer.css";
 
 import WindowWrapper from "#hoc/WindowWrapper";
 import WindowControls from "#components/WindowControls";
+import { useResumeUrl } from "./resumeFile";
 
-const Resume = () => (
+const Resume = () => {
+  const resumeUrl = useResumeUrl();
+  return (
   <>
     <div id="window-header">
       <WindowControls target="resume" />
       <h2>Resume.pdf</h2>
 
       <a
-        href="files/resume.pdf"
-        download
+        href={resumeUrl ?? undefined}
+        download="Kobe-Genfi-Resume.pdf"
         className="cursor-pointer"
         title="Download resume"
       >
@@ -28,11 +31,14 @@ const Resume = () => (
       </a>
     </div>
 
-    <Document className="resume-pdf" file="files/resume.pdf">
+    {resumeUrl && (
+    <Document className="resume-pdf" file={resumeUrl}>
       <Page pageNumber={1} renderTextLayer renderAnnotationLayer />
     </Document>
+    )}
   </>
-);
+  );
+};
 
 const ResumeWindow = WindowWrapper(Resume, "resume");
 
