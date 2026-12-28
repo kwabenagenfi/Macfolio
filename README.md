@@ -39,7 +39,7 @@
 
 The macOS-desktop portfolio of **Kobe Kwabena Genfi** — founder and architect of **Phomin** (Dec 2026), where he completed 4,500 deliveries in 2026 by himself and is building dispatch/logistics algorithms and the Mino delivery robot. Previously a Software Engineering Intern at Walmart Global Tech (Jun–Sep 2026, API Infrastructure + Delivery); at Fomena, AI search grew +54% (3,500 → 5,400). Focus: LLM token optimization and robotic ML inference. UC Cincinnati Computer Science + Mathematics; UC Berkeley on hold.
 
-**Links:** [kwabehagenfi.com](https://kwabehagenfi.com) · [GitHub](https://github.com/kwabenagenfi) · [LinkedIn](https://www.linkedin.com/in/kwabeha-genfi-a547182a3) · [This repo](https://github.com/kwabenagenfi/Macfolio)
+**Links:** [kwabehagenfi.com](https://kwabehagenfi.com) · [GitHub](https://github.com/kwabenagenfi) · [LinkedIn](https://www.linkedin.com/in/kobe-kwabeha-genfi-a547182a3) · [This repo](https://github.com/kwabenagenfi/Macfolio)
 
 A fully interactive macOS-inspired desktop experience featuring a fluid animated Dock with realistic physics. This portfolio includes draggable, resizable application windows like Finder, Safari, Photos, and Terminal packed with smooth GSAP animations.
 
@@ -134,5 +134,5 @@ Open [http://localhost:5173](http://localhost:5173) in your browser to view the 
 
 - Website: [kwabehagenfi.com](https://kwabehagenfi.com)
 - GitHub: [github.com/kwabenagenfi](https://github.com/kwabenagenfi)
-- LinkedIn: [linkedin.com/in/kwabeha-genfi-a547182a3](https://www.linkedin.com/in/kwabeha-genfi-a547182a3)
+- LinkedIn: [linkedin.com/in/kobe-kwabeha-genfi-a547182a3](https://www.linkedin.com/in/kobe-kwabeha-genfi-a547182a3)
 - Repository: [github.com/kwabenagenfi/Macfolio](https://github.com/kwabenagenfi/Macfolio)

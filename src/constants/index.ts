@@ -221,7 +221,7 @@ const blogPosts: BlogPost[] = [
     title:
       "Walmart Global Tech: Software Engineering Intern, API Infrastructure + Delivery (Jun–Sep 2026)",
     image: "/images/blog2.png",
-    link: "https://www.linkedin.com/in/kwabeha-genfi-a547182a3",
+    link: "https://www.linkedin.com/in/kobe-kwabeha-genfi-a547182a3",
   },
   {
     id: 3,
@@ -281,7 +281,7 @@ const socials: Social[] = [
     text: "LinkedIn",
     icon: "/icons/linkedin.svg",
     bg: "#05b6f6",
-    link: "https://www.linkedin.com/in/kwabeha-genfi-a547182a3",
+    link: "https://www.linkedin.com/in/kobe-kwabeha-genfi-a547182a3",
   },
   {
     id: 3,
