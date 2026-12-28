@@ -60,6 +60,12 @@ const Finder = () => {
 
         <ul className="content">
           {activeLocation?.kind === "folder" &&
+            activeLocation.children.length === 0 && (
+              <li className="absolute inset-0 flex items-center justify-center text-sm text-gray-400">
+                {activeLocation.name} is empty
+              </li>
+            )}
+          {activeLocation?.kind === "folder" &&
             activeLocation.children?.map((item) => (
               <li
                 key={item.id}
