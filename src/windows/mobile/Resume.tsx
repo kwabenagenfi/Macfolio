@@ -2,6 +2,7 @@ import MobileWindowWrapper from "#hoc/MobileWindowWrapper";
 import MobileWindowHeader from "#components/mobile/WindowHeader";
 import { Document, Page, pdfjs } from "react-pdf";
 import { useState, useRef, useLayoutEffect } from "react";
+import { useResumeUrl } from "../resumeFile";
 
 pdfjs.GlobalWorkerOptions.workerSrc = new URL(
   "pdfjs-dist/build/pdf.worker.min.mjs",
@@ -12,6 +13,7 @@ import "react-pdf/dist/Page/AnnotationLayer.css";
 import "react-pdf/dist/Page/TextLayer.css";
 
 const MobileResumeContent = () => {
+  const resumeUrl = useResumeUrl();
   const containerRef = useRef<HTMLDivElement | null>(null);
   const [containerWidth, setContainerWidth] = useState(0);
 
@@ -39,7 +41,8 @@ const MobileResumeContent = () => {
       <MobileWindowHeader windowKey="resume" title="Resume" />
 
       <div ref={containerRef} className="w-full">
-        <Document className="resume-pdf" file="files/resume.pdf">
+        {resumeUrl && (
+        <Document className="resume-pdf" file={resumeUrl}>
           <Page
             pageNumber={1}
             width={containerWidth || undefined}
@@ -47,6 +50,7 @@ const MobileResumeContent = () => {
             renderAnnotationLayer
           />
         </Document>
+        )}
       </div>
     </>
   );
