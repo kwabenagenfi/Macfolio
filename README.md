@@ -1,6 +1,6 @@
 <div align="center">
   <br />
-    <a href="" target="_blank">
+    <a href="https://kwabehagenfi.com" target="_blank">
       <img src="public/readme/readme-hero.webp" alt="Project Banner">
     </a>
   <br />
@@ -12,9 +12,19 @@
 <img src="https://img.shields.io/badge/Zustand-614A1F?style=for-the-badge&logo=zustand&logoColor=white" />
   </div>
 
-  <h3 align="center">macOS Portfolio</h3>
+  <h3 align="center">macOS Portfolio — Kobe Kwabena Genfi</h3>
 
 </div>
+
+
+## 🚀 Projects
+
+1. **Mino Robot** — Phomin's delivery robot: LiDAR sensing, four hub wheels, and heated, sealed cargo, built toward Level 4 autonomy in defined operating areas. Robotic ML inference where latency, power, and safety are the constraints.
+2. **Dispatch/Logistics** — Dispatch, routing, batching, and ETA algorithms for Phomin — sharper, more efficient logistical routes and combinations, one food delivery at a time. Grounded in 4,500 deliveries I completed by myself in 2026.
+3. **iMessage Instinct Agent** — Phomin's iMessage contact and dietary agent: a customer agent that knows the person, their food, and their order — built as a direct Instinct competitor, with guardrails mapped before scale.
+4. **Inference Labs** — Born from the Instinct agent and LLM work: hands-on labs on token optimization, KV cache, decoding, batching, precision, and p99 latency — how models run fast, measured instead of guessed.
+5. **College Radio** — My lead passion project: a cross-platform playlist converter between Apple Music and Spotify, with local-event discovery and ticketing. React Native, Python parsing backend, competitive research against Airbuds/AirbudFM.
+6. **ANIM** — Chief Technical Officer / co-founder of a sports-recruiting platform, leading a team of 4 developers: athlete progress-tracking plus ANIM Scout, the recruiter feed with save/watchlist profiles and direct messaging.
 
 ## 📋 <a name="table">Table of Contents</a>
 
@@ -26,6 +36,10 @@
 6. 🚀 [More](#more)
 
 ## <a name="introduction">✨ Introduction</a>
+
+The macOS-desktop portfolio of **Kobe Kwabena Genfi** — founder and architect of **Phomin** (Dec 2026), where he completed 4,500 deliveries in 2026 by himself and is building dispatch/logistics algorithms and the Mino delivery robot. Previously a Software Engineering Intern at Walmart Global Tech (Jun–Sep 2026, API Infrastructure + Delivery); at Fomena, AI search grew +54% (3,500 → 5,400). Focus: LLM token optimization and robotic ML inference. UC Cincinnati Computer Science + Mathematics; UC Berkeley on hold.
+
+**Links:** [kwabehagenfi.com](https://kwabehagenfi.com) · [GitHub](https://github.com/kwabenagenfi) · [LinkedIn](https://www.linkedin.com/in/kwabeha-genfi-a547182a3) · [This repo](https://github.com/kwabenagenfi/Macfolio)
 
 A fully interactive macOS-inspired desktop experience featuring a fluid animated Dock with realistic physics. This portfolio includes draggable, resizable application windows like Finder, Safari, Photos, and Terminal packed with smooth GSAP animations.
 
@@ -97,7 +111,7 @@ Make sure you have the following installed on your machine:
 **Cloning the Repository**
 
 ```bash
-git clone [git remote URL]
+git clone https://github.com/kwabenagenfi/Macfolio.git
 ```
 
 **Installation**
@@ -115,3 +129,10 @@ npm run dev
 ```
 
 Open [http://localhost:5173](http://localhost:5173) in your browser to view the project.
+
+## <a name="links">🔗 Links</a>
+
+- Website: [kwabehagenfi.com](https://kwabehagenfi.com)
+- GitHub: [github.com/kwabenagenfi](https://github.com/kwabenagenfi)
+- LinkedIn: [linkedin.com/in/kwabeha-genfi-a547182a3](https://www.linkedin.com/in/kwabeha-genfi-a547182a3)
+- Repository: [github.com/kwabenagenfi/Macfolio](https://github.com/kwabenagenfi/Macfolio)

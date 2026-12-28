@@ -17,8 +17,8 @@ const Contact = () => (
       />
 
       <h3>Let's Connect</h3>
-      <p>Got an idea? A bug to squash? Or just wanna talk tech? I'm in.</p>
-      <p className="text-sm text-gray-400">genfika@mail.uc.edu &middot; Cincinnati, OH</p>
+      <p>Founder & architect of Phomin. Got an idea, or want to talk delivery, robots, and inference? I'm in.</p>
+      <p className="text-sm text-gray-400">genfika@mail.uc.edu &middot; San Francisco, CA</p>
 
       <ul>
         {socials.map(({ id, bg, link, icon, text }) => (
